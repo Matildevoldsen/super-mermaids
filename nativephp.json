@@ -1,0 +1,19 @@
+{
+    "namespace": "Mermaid",
+    "components": [],
+    "bridge_functions": [],
+    "android": {
+        "min_version": 33,
+        "dependencies": {
+            "implementation": []
+        }
+    },
+    "ios": {
+        "min_version": "18.2",
+        "dependencies": {
+            "swift_packages": [],
+            "pods": []
+        }
+    },
+    "hooks": {}
+}

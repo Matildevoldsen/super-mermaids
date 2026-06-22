@@ -1,0 +1,30 @@
+{
+    "name": "tilly/nativephp-mermaid",
+    "description": "NativePHP Mermaid integration package for streamed markdown diagram options.",
+    "type": "nativephp-ui-plugin",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Tilly\\NativephpMermaid\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.4",
+        "illuminate/support": "^13.0",
+        "nativephp/mobile": "*"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.0",
+        "pestphp/pest": "^4.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tilly\\NativephpMermaid\\MermaidServiceProvider"
+            ]
+        },
+        "nativephp": {
+            "manifest": "nativephp.json"
+        }
+    }
+}
